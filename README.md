@@ -19,9 +19,15 @@ Or: `python3 -m http.server 8080 --directory game` and open http://localhost:808
 
 ## How a session goes
 
-One slow rotating puzzle. A moth drifts around a quiet moon dial; drag the ring (or use the arrow keys) to turn it gently and bring the glowing petal to the moth. Each time a petal rests, it stays lit, a soft chime sounds, and the room dims one step while the ambient tone grows quieter. After six petals rest, the session closes on a short breathing cue — a circle that slowly expands and contracts, "breathe in… breathe out…", three slow breaths — then "good night".
+One slow rotating puzzle. A moth drifts around a quiet moon dial; drag the ring
+(or use the arrow keys) to turn it gently and bring the glowing petal to the
+moth. Each time a petal rests, it stays lit, a soft chime sounds, and the room
+dims one step while the ambient tone grows quieter. After six petals rest, the
+session closes on a short breathing cue — a circle that slowly expands and
+contracts, "breathe in… breathe out…", three slow breaths — then "good night".
 
-There is no score, no timer, no fail state and no fast action. The whole point is a calm wind-down for an adult who plays to switch off.
+There is no score, no timer, no fail state and no fast action. The whole point
+is a calm wind-down for an adult who plays to switch off.
 
 ## Controls
 
@@ -31,4 +37,6 @@ There is no score, no timer, no fail state and no fast action. The whole point i
 
 ## Screenshots
 
-`?shot=start`, `?shot=play` and `?shot=end` (with `&seed=N`) stage the three moments of a session — the bright opening, the dimmed middle, and the closing breathing cue — for a deterministic screenshot.
+`?shot=start`, `?shot=play` and `?shot=end` (with `&seed=N`) stage the three
+moments of a session — the bright opening, the dimmed middle, and the closing
+breathing cue — for a deterministic screenshot.
